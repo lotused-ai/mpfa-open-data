@@ -1,7 +1,7 @@
 {
   "source": "https://data.gov.hk/en-datasets/provider/mpfa",
   "provider": "Mandatory Provident Fund Schemes Authority",
-  "fetched_at": "2026-11-20T09:59:38+00:00",
+  "fetched_at": "2026-11-27T10:49:36+00:00",
   "resources": [
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -87,8 +87,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/contributions_received_and_benefits_paid02_en.csv",
       "path": "data/current/contributions-received-and-benefits-paid/en/contributions_received_and_benefits_paid02_en.csv",
       "status": "ok",
-      "sha256": "629b6f70e900f24863b75e6a7d8088eadcceb7fe37b7b60ff7e8eb3b9f29c3a2",
-      "bytes": 1811
+      "sha256": "861fa68b27b419a63af89fef7479d1dae319019e52c153aa1e8de99496c6fe72",
+      "bytes": 1864
     },
     {
       "dataset": "contributions-received-and-benefits-paid",
@@ -98,8 +98,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/contributions_received_and_benefits_paid02_tc.csv",
       "path": "data/current/contributions-received-and-benefits-paid/tc/contributions_received_and_benefits_paid02_tc.csv",
       "status": "ok",
-      "sha256": "c50d265d7bcfa6a5dc2fbeae5f861c5c382d0981b02611dfcf30fbb159ba864a",
-      "bytes": 1618
+      "sha256": "e7525820c86b4fd9b85e3c57bd7805cb3902dbc7393b6f8e61df4c6c689edae7",
+      "bytes": 1671
     },
     {
       "dataset": "contributions-received-and-benefits-paid",
@@ -109,8 +109,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/contributions_received_and_benefits_paid02_sc.csv",
       "path": "data/current/contributions-received-and-benefits-paid/sc/contributions_received_and_benefits_paid02_sc.csv",
       "status": "ok",
-      "sha256": "877173c02b768611ad29886e41e3730a23a91c757bc52ada257b3985d9a94b74",
-      "bytes": 3034
+      "sha256": "4d8909f7fe516401135b3cbe888b4c25f22671a7fbe0f218c64c7a3e5ab8a661",
+      "bytes": 3140
     },
     {
       "dataset": "contributions-received-and-benefits-paid",
@@ -120,8 +120,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/contributions_received_and_benefits_paid01_en.xlsx",
       "path": "data/current/contributions-received-and-benefits-paid/en/contributions_received_and_benefits_paid01_en.xlsx",
       "status": "ok",
-      "sha256": "fb7d1ce2ef953cb73315d654b85a2b3ed66a4da9f6526edb640c8b9169f0b6bd",
-      "bytes": 12530
+      "sha256": "9927817098d5d16387024b15db09e284b438f6af4843e00f9d26b152705dc6f8",
+      "bytes": 12571
     },
     {
       "dataset": "contributions-received-and-benefits-paid",
@@ -131,8 +131,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/contributions_received_and_benefits_paid01_tc.xlsx",
       "path": "data/current/contributions-received-and-benefits-paid/tc/contributions_received_and_benefits_paid01_tc.xlsx",
       "status": "ok",
-      "sha256": "4d8272445b598ea86316a1bc506e4da7b290f3dda826f6780abd4c0d3277d68d",
-      "bytes": 12386
+      "sha256": "c304eaacace64a09524bcf906795f6d5ddfe8fb35967631d9810c50dbe13e5fa",
+      "bytes": 12442
     },
     {
       "dataset": "contributions-received-and-benefits-paid",
@@ -142,8 +142,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/contributions_received_and_benefits_paid01_sc.xlsx",
       "path": "data/current/contributions-received-and-benefits-paid/sc/contributions_received_and_benefits_paid01_sc.xlsx",
       "status": "ok",
-      "sha256": "f397a2e28f1f3f12c9e2462ad493b8f5602af36c149da63abcbbc4e63d88a957",
-      "bytes": 12185
+      "sha256": "b0f95ea26ab422fff75975466de0726288d3b7b3ec9beee15e6947c62ec99717",
+      "bytes": 12240
     },
     {
       "dataset": "contributions-received-and-benefits-paid",
@@ -163,8 +163,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_accounts02_en.csv",
       "path": "data/current/number-of-mpf-accounts/en/number_of_mpf_accounts02_en.csv",
       "status": "ok",
-      "sha256": "437a7f2300810da7c6de8e98693a30359d5a9f03dcfdad84ead6776e33027820",
-      "bytes": 1008
+      "sha256": "fc3762fd1332f7ef64c8567593ab24d966d09573dc5ef83760d840896a8eef86",
+      "bytes": 1043
     },
     {
       "dataset": "number-of-mpf-accounts",
@@ -174,8 +174,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_accounts02_tc.csv",
       "path": "data/current/number-of-mpf-accounts/tc/number_of_mpf_accounts02_tc.csv",
       "status": "ok",
-      "sha256": "6dc4ecc6acd5a3761bad9ba801aaa8386f9c674f71878fefc06a1ceaccba012e",
-      "bytes": 941
+      "sha256": "61393d082ca8534086ff24df5cc1e355a54e8a5342bd43019e30b9d7506e92e6",
+      "bytes": 976
     },
     {
       "dataset": "number-of-mpf-accounts",
@@ -185,8 +185,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_accounts02_sc.csv",
       "path": "data/current/number-of-mpf-accounts/sc/number_of_mpf_accounts02_sc.csv",
       "status": "ok",
-      "sha256": "80cb5e63c1153e08a5ceec7f1d591bf95b79f87da248c6a2431f14ef1b122f1c",
-      "bytes": 1832
+      "sha256": "10465fb107b3b0b4fb6a9834f7cfe7755f691bf5ac785e8b562c38233c8cd1ab",
+      "bytes": 1902
     },
     {
       "dataset": "number-of-mpf-accounts",
@@ -196,8 +196,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_accounts01_en.xlsx",
       "path": "data/current/number-of-mpf-accounts/en/number_of_mpf_accounts01_en.xlsx",
       "status": "ok",
-      "sha256": "6d48dd1b578cbbb7081467248e5f7a61c0f422b8a10053ee4a24dc3def950af8",
-      "bytes": 11146
+      "sha256": "73f5a1036679b5ccce56dc6c9d8f54def72848bc48203697495b77363e327ad9",
+      "bytes": 11179
     },
     {
       "dataset": "number-of-mpf-accounts",
@@ -207,8 +207,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_accounts01_tc.xlsx",
       "path": "data/current/number-of-mpf-accounts/tc/number_of_mpf_accounts01_tc.xlsx",
       "status": "ok",
-      "sha256": "ad3e55c4071a16984536f5379299c57b466e7d9b3b72498d5aab902282dfd597",
-      "bytes": 11207
+      "sha256": "cfe404143f157179b9a408e68f348ad57e82009cff45426b5e7f2fce8c4aa2aa",
+      "bytes": 11240
     },
     {
       "dataset": "number-of-mpf-accounts",
@@ -218,8 +218,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_accounts01_sc.xlsx",
       "path": "data/current/number-of-mpf-accounts/sc/number_of_mpf_accounts01_sc.xlsx",
       "status": "ok",
-      "sha256": "71a22293b7be50ad21b5e785e2d17853571cc7ad4f1887890921df1f3d07ac15",
-      "bytes": 11199
+      "sha256": "face387a01221e99a32cc27ff1dec0dc9cfe5c06d3bdff94d8e2b0426587e006",
+      "bytes": 11234
     },
     {
       "dataset": "number-of-mpf-accounts",
@@ -239,8 +239,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/net_asset_values_of_approved_constituent_funds02_en.csv",
       "path": "data/current/net-asset-values-of-approved-constituent-funds/en/net_asset_values_of_approved_constituent_funds02_en.csv",
       "status": "ok",
-      "sha256": "62d7ad4deaafc418fb60393f21b987aa8bafcc6aa85a1b9d9b0a48ac408e9b35",
-      "bytes": 1754
+      "sha256": "a6f1ca3331e022c8ee3b0d9e5ddce056a44fadb79cac8fe0fd1134923114b1e7",
+      "bytes": 1810
     },
     {
       "dataset": "net-asset-values-of-approved-constituent-funds",
@@ -250,8 +250,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/net_asset_values_of_approved_constituent_funds02_tc.csv",
       "path": "data/current/net-asset-values-of-approved-constituent-funds/tc/net_asset_values_of_approved_constituent_funds02_tc.csv",
       "status": "ok",
-      "sha256": "35229b0333cfe5c86805cebd099775196eb7116f51c479652301f8b507f166e0",
-      "bytes": 1688
+      "sha256": "aa79be53be708c56811bcfdaa7f11a6627d20bbb19cec6d6d3f2314827d0a4e5",
+      "bytes": 1746
     },
     {
       "dataset": "net-asset-values-of-approved-constituent-funds",
@@ -261,8 +261,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/net_asset_values_of_approved_constituent_funds02_sc.csv",
       "path": "data/current/net-asset-values-of-approved-constituent-funds/sc/net_asset_values_of_approved_constituent_funds02_sc.csv",
       "status": "ok",
-      "sha256": "233c51fcc85ee75bcfbc425e7c5c8c72a273112a007409c7ae4c792529681007",
-      "bytes": 3226
+      "sha256": "c7669a0f9fbe588391a648cacc6e18a641704a5b1a6afb11e6a717ecab46579f",
+      "bytes": 3342
     },
     {
       "dataset": "net-asset-values-of-approved-constituent-funds",
@@ -272,8 +272,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/net_asset_values_of_approved_constituent_funds01_en.xlsx",
       "path": "data/current/net-asset-values-of-approved-constituent-funds/en/net_asset_values_of_approved_constituent_funds01_en.xlsx",
       "status": "ok",
-      "sha256": "687bc88fdf5558a78725db59e803529775b642425b9666cecb6bd56222c0d664",
-      "bytes": 12130
+      "sha256": "11a2a76662993b6615f2e2370de73cb8fea10238b7e1de5052f55e3518caf1b0",
+      "bytes": 12196
     },
     {
       "dataset": "net-asset-values-of-approved-constituent-funds",
@@ -283,8 +283,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/net_asset_values_of_approved_constituent_funds01_tc.xlsx",
       "path": "data/current/net-asset-values-of-approved-constituent-funds/tc/net_asset_values_of_approved_constituent_funds01_tc.xlsx",
       "status": "ok",
-      "sha256": "5a26d639397b39951f23c1a03e7097169fb09ab553c2f6f39f5e89db6f22e0ac",
-      "bytes": 12394
+      "sha256": "5f3bdcba8fee454cbb4675f8ba97197248b44ca69b36469efec2c198e2964f3a",
+      "bytes": 12455
     },
     {
       "dataset": "net-asset-values-of-approved-constituent-funds",
@@ -294,8 +294,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/net_asset_values_of_approved_constituent_funds01_sc.xlsx",
       "path": "data/current/net-asset-values-of-approved-constituent-funds/sc/net_asset_values_of_approved_constituent_funds01_sc.xlsx",
       "status": "ok",
-      "sha256": "76c422292e39df3cf8257b325c43608938d7acd96794e33f372a7dc638dee38d",
-      "bytes": 12222
+      "sha256": "923c71b13fd16c017cc31a8b05bff826dfdf579c44400253382bec8f83224679",
+      "bytes": 12284
     },
     {
       "dataset": "net-asset-values-of-approved-constituent-funds",
@@ -315,8 +315,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/mpf_assets_invested_in_dis_constituent_funds02_en.csv",
       "path": "data/current/mpf-assets-invested-in-dis-constituent-funds/en/mpf_assets_invested_in_dis_constituent_funds02_en.csv",
       "status": "ok",
-      "sha256": "bc60b776710c8d837f443b9f9f75fa86c0c7aafcba5a251c3d69c9540b8f6e69",
-      "bytes": 939
+      "sha256": "3e87fdfe88ab2686b2709665417dcc775231d5ad4d725ccc98647a9fe11258d6",
+      "bytes": 971
     },
     {
       "dataset": "mpf-assets-invested-in-dis-constituent-funds",
@@ -326,8 +326,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/mpf_assets_invested_in_dis_constituent_funds02_tc.csv",
       "path": "data/current/mpf-assets-invested-in-dis-constituent-funds/tc/mpf_assets_invested_in_dis_constituent_funds02_tc.csv",
       "status": "ok",
-      "sha256": "3991e8062d62f00fc476f4cd8bcf2df4de0650500bbf399207b0f8fdc599899b",
-      "bytes": 909
+      "sha256": "bd566a2abbb935ccd4801aa158951327d7764f51ffce22c0436de055b292f675",
+      "bytes": 941
     },
     {
       "dataset": "mpf-assets-invested-in-dis-constituent-funds",
@@ -337,8 +337,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/mpf_assets_invested_in_dis_constituent_funds02_sc.csv",
       "path": "data/current/mpf-assets-invested-in-dis-constituent-funds/sc/mpf_assets_invested_in_dis_constituent_funds02_sc.csv",
       "status": "ok",
-      "sha256": "307abe61f4014dcd515c7a445af61b588725998d01b90792f942217b65cbbbc0",
-      "bytes": 1764
+      "sha256": "2a17988d589afadf9aba190cb639e5a2940607e9fb95578a8a2b7fe43416b43e",
+      "bytes": 1828
     },
     {
       "dataset": "mpf-assets-invested-in-dis-constituent-funds",
@@ -348,8 +348,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/mpf_assets_invested_in_dis_constituent_funds01_en.xlsx",
       "path": "data/current/mpf-assets-invested-in-dis-constituent-funds/en/mpf_assets_invested_in_dis_constituent_funds01_en.xlsx",
       "status": "ok",
-      "sha256": "6b62b790804b75aab4fced4809972ef4ed350772da52ff6451c255b7faf4fb88",
-      "bytes": 11551
+      "sha256": "71b35ef8c378ced81d99c4f00527e230f2ef587718f5b0b87a77d9a11640002d",
+      "bytes": 11586
     },
     {
       "dataset": "mpf-assets-invested-in-dis-constituent-funds",
@@ -359,8 +359,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/mpf_assets_invested_in_dis_constituent_funds01_tc.xlsx",
       "path": "data/current/mpf-assets-invested-in-dis-constituent-funds/tc/mpf_assets_invested_in_dis_constituent_funds01_tc.xlsx",
       "status": "ok",
-      "sha256": "0e3b1dbeef5bdc832daee8c45b4159732f971f0064951b3a335f4b9d5345d256",
-      "bytes": 11854
+      "sha256": "3373a2522320c2be5aa77b21578405fbafd58238a6ea1ea9c1a172e240f4c3aa",
+      "bytes": 11887
     },
     {
       "dataset": "mpf-assets-invested-in-dis-constituent-funds",
@@ -370,8 +370,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/mpf_assets_invested_in_dis_constituent_funds01_sc.xlsx",
       "path": "data/current/mpf-assets-invested-in-dis-constituent-funds/sc/mpf_assets_invested_in_dis_constituent_funds01_sc.xlsx",
       "status": "ok",
-      "sha256": "6887e91a65c1c16a618d5ebe6048868f52a8652990468068ae2ef16c1d2edfe3",
-      "bytes": 11854
+      "sha256": "74866432121dc14f95b8a47bd958db0ed2dd4015010279e303f7f8b738b75fd2",
+      "bytes": 11890
     },
     {
       "dataset": "mpf-assets-invested-in-dis-constituent-funds",
@@ -391,8 +391,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_accounts_investing_in_dis_constituent_funds02_en.csv",
       "path": "data/current/number-of-accounts-investing-in-dis-constituent-funds/en/number_of_accounts_investing_in_dis_constituent_funds02_en.csv",
       "status": "ok",
-      "sha256": "b5c322ad25902f506c7cb456f44d6b0101cd4759b8878a2ae478a9c1c7393512",
-      "bytes": 1116
+      "sha256": "c1c893cceed2a36201672b785f4e88739fd561b4b5f2ca11a54b7da020ed42eb",
+      "bytes": 1151
     },
     {
       "dataset": "number-of-accounts-investing-in-dis-constituent-funds",
@@ -402,8 +402,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_accounts_investing_in_dis_constituent_funds02_tc.csv",
       "path": "data/current/number-of-accounts-investing-in-dis-constituent-funds/tc/number_of_accounts_investing_in_dis_constituent_funds02_tc.csv",
       "status": "ok",
-      "sha256": "05b38100b194b8f56ec6ddf553b44a902064e0ebf15e740e84393e62b8d2e9ef",
-      "bytes": 1043
+      "sha256": "e450b92a382c8dad578a186b78a5e6d2a8d0f1a605fdec9d0bbda9e11fcfbe5a",
+      "bytes": 1078
     },
     {
       "dataset": "number-of-accounts-investing-in-dis-constituent-funds",
@@ -413,8 +413,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_accounts_investing_in_dis_constituent_funds02_sc.csv",
       "path": "data/current/number-of-accounts-investing-in-dis-constituent-funds/sc/number_of_accounts_investing_in_dis_constituent_funds02_sc.csv",
       "status": "ok",
-      "sha256": "04ba4e11ea2329af622e9d5dade226d755b86c143421165d06fd4e7233553232",
-      "bytes": 1976
+      "sha256": "0c150fe2adb4b3fe9ee0cf6808cbc29482bbea6b4bd8867c29598be03913b99d",
+      "bytes": 2046
     },
     {
       "dataset": "number-of-accounts-investing-in-dis-constituent-funds",
@@ -424,8 +424,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_accounts_investing_in_dis_constituent_funds01_en.xlsx",
       "path": "data/current/number-of-accounts-investing-in-dis-constituent-funds/en/number_of_accounts_investing_in_dis_constituent_funds01_en.xlsx",
       "status": "ok",
-      "sha256": "c00e2e2ef450bf1bac3be05a3da1820a9c1a59a85fb0b75d1162be910481f2b5",
-      "bytes": 11233
+      "sha256": "0dd061fc6675950eb5cdd7bccb19c070ac98485f00b5ad1f75479af9a4e7c374",
+      "bytes": 11273
     },
     {
       "dataset": "number-of-accounts-investing-in-dis-constituent-funds",
@@ -435,8 +435,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_accounts_investing_in_dis_constituent_funds01_tc.xlsx",
       "path": "data/current/number-of-accounts-investing-in-dis-constituent-funds/tc/number_of_accounts_investing_in_dis_constituent_funds01_tc.xlsx",
       "status": "ok",
-      "sha256": "f294ebf6c8e7afb915bd08007ae2e44f1f29cec10e66f9a9a6f2f028b9f20ddb",
-      "bytes": 11330
+      "sha256": "25732858488672a4dc042591f3fb3cb25b39248e1e2b63e39483bf1912a2722a",
+      "bytes": 11366
     },
     {
       "dataset": "number-of-accounts-investing-in-dis-constituent-funds",
@@ -446,8 +446,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_accounts_investing_in_dis_constituent_funds01_sc.xlsx",
       "path": "data/current/number-of-accounts-investing-in-dis-constituent-funds/sc/number_of_accounts_investing_in_dis_constituent_funds01_sc.xlsx",
       "status": "ok",
-      "sha256": "19f0aad05a1863b33b2877151643488d4d477f64e2a155a1b888faa0d54952d6",
-      "bytes": 11333
+      "sha256": "4d8854f6b7ef62cd1ecd9d7e3ad20409c2a602387cc188255ed6ca0e79e0d7ca",
+      "bytes": 11370
     },
     {
       "dataset": "number-of-accounts-investing-in-dis-constituent-funds",
