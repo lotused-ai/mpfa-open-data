@@ -1,7 +1,7 @@
 {
   "source": "https://data.gov.hk/en-datasets/provider/mpfa",
   "provider": "Mandatory Provident Fund Schemes Authority",
-  "fetched_at": "2026-12-04T13:41:48+00:00",
+  "fetched_at": "2026-12-11T18:08:12+00:00",
   "resources": [
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -11,8 +11,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_trustees_schemes_and_funds02_en.csv",
       "path": "data/current/number-of-mpf-trustees-schemes-and-funds/en/number_of_mpf_trustees_schemes_and_funds02_en.csv",
       "status": "ok",
-      "sha256": "447f85bfe6fe53d738971a91ac5bf170c2488f05f2f5d7f5b749be49a4644b90",
-      "bytes": 2666
+      "sha256": "115ff47af5af57602e735919a0347be1800cb3d90cf1d56a42a6620cab514fad",
+      "bytes": 2696
     },
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -22,8 +22,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_trustees_schemes_and_funds02_tc.csv",
       "path": "data/current/number-of-mpf-trustees-schemes-and-funds/tc/number_of_mpf_trustees_schemes_and_funds02_tc.csv",
       "status": "ok",
-      "sha256": "a6c916a48035dc9f372c920f92f9d14bf90935c7442d92481c3d907198d44cc0",
-      "bytes": 2559
+      "sha256": "49a718bf01932b3c8658019d7c9f2e8589d8b9a13fb48af23ddcb1de991922b0",
+      "bytes": 2589
     },
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -33,8 +33,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_trustees_schemes_and_funds02_sc.csv",
       "path": "data/current/number-of-mpf-trustees-schemes-and-funds/sc/number_of_mpf_trustees_schemes_and_funds02_sc.csv",
       "status": "ok",
-      "sha256": "ba7b3cdf61ff397ca4bb30e8943462444fa058595577c5685127018d8e525d40",
-      "bytes": 5026
+      "sha256": "9c92bb826b223be7e8ffde99cf5302af3e757bd8831cddf75867bffd3be62a59",
+      "bytes": 5086
     },
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -44,8 +44,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_trustees_schemes_and_funds01_en.xlsx",
       "path": "data/current/number-of-mpf-trustees-schemes-and-funds/en/number_of_mpf_trustees_schemes_and_funds01_en.xlsx",
       "status": "ok",
-      "sha256": "8b50ddf500abee400a30005ca283267322edb59ef46bbaacbebfc6b85c51f9b8",
-      "bytes": 13307
+      "sha256": "55c4f34b9fe003b6735121d1cabc0610d0fb275607b30837df4fc7be7ffa038e",
+      "bytes": 13336
     },
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -55,8 +55,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_trustees_schemes_and_funds01_tc.xlsx",
       "path": "data/current/number-of-mpf-trustees-schemes-and-funds/tc/number_of_mpf_trustees_schemes_and_funds01_tc.xlsx",
       "status": "ok",
-      "sha256": "73dc27dfb0f9393afd59fb9df4e1055dbb8476d28cc99b054874b9b767b2496d",
-      "bytes": 13337
+      "sha256": "25d9d136e7ba1d1cbf2339c2669a712dc236e4c1e11d1abb059d2cc0487db7bd",
+      "bytes": 13357
     },
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -66,8 +66,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_trustees_schemes_and_funds01_sc.xlsx",
       "path": "data/current/number-of-mpf-trustees-schemes-and-funds/sc/number_of_mpf_trustees_schemes_and_funds01_sc.xlsx",
       "status": "ok",
-      "sha256": "88ba13441a5a8be905e2a724c55e176bc9c4d4fcccdb7ea0a089a90863cb0b81",
-      "bytes": 13335
+      "sha256": "6ea7ef31fecb7b90e84e3468a2eaf035bf1601dece495fed82760a2a02e8dcc4",
+      "bytes": 13359
     },
     {
       "dataset": "number-of-mpf-trustees-schemes-and-funds",
@@ -467,8 +467,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_intermediaries02_en.csv",
       "path": "data/current/number-of-mpf-intermediaries/en/number_of_mpf_intermediaries02_en.csv",
       "status": "ok",
-      "sha256": "f8ffeef182e702f4039ff59418d9224ff84b0f9c5cfc055621c5d0f7632f8fda",
-      "bytes": 1880
+      "sha256": "483e5187ac2178ca28d628f0ad2ff0302e7e921a4d0caaea6d1480da747b33c6",
+      "bytes": 1902
     },
     {
       "dataset": "number-of-mpf-intermediaries",
@@ -478,8 +478,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_intermediaries02_tc.csv",
       "path": "data/current/number-of-mpf-intermediaries/tc/number_of_mpf_intermediaries02_tc.csv",
       "status": "ok",
-      "sha256": "01704477be83aea0f9a857e4c04f5acc2fc2584510ca382ccd3e8da241983bbd",
-      "bytes": 1838
+      "sha256": "4ec58be25e10e6424036a651b3434393e1fb86ea60b1934a14c0d5a323d5944a",
+      "bytes": 1860
     },
     {
       "dataset": "number-of-mpf-intermediaries",
@@ -489,8 +489,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_intermediaries02_sc.csv",
       "path": "data/current/number-of-mpf-intermediaries/sc/number_of_mpf_intermediaries02_sc.csv",
       "status": "ok",
-      "sha256": "c71f2e38b8f4906a3b701c048b719e5a5811cb84eac20f44e0005c11ba8591f7",
-      "bytes": 3646
+      "sha256": "c5ca1773bc690aa92e47972beedb2d48e4ccca89de51f783f5578a0bc714e244",
+      "bytes": 3690
     },
     {
       "dataset": "number-of-mpf-intermediaries",
@@ -500,8 +500,8 @@
       "url": "https://www.mpfa.org.hk/en/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_intermediaries01_en.xlsx",
       "path": "data/current/number-of-mpf-intermediaries/en/number_of_mpf_intermediaries01_en.xlsx",
       "status": "ok",
-      "sha256": "fb5bdd637fe2b069184d05d2ea009972c06436a69b794d8b5c59a5c3efa1bdbe",
-      "bytes": 12413
+      "sha256": "4d70734ff605edc70360202abc782d921862688d284f4d6976a52583054867b4",
+      "bytes": 12428
     },
     {
       "dataset": "number-of-mpf-intermediaries",
@@ -511,8 +511,8 @@
       "url": "https://www.mpfa.org.hk/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_intermediaries01_tc.xlsx",
       "path": "data/current/number-of-mpf-intermediaries/tc/number_of_mpf_intermediaries01_tc.xlsx",
       "status": "ok",
-      "sha256": "d18fb079c6831bccb9e7329f142bcc73aeb0adf071367c2e89448659036da816",
-      "bytes": 12417
+      "sha256": "eb912706994b6a0550629cd2d8e23d93b4198497d6ed6944ac20d17f2b8725c0",
+      "bytes": 12435
     },
     {
       "dataset": "number-of-mpf-intermediaries",
@@ -522,8 +522,8 @@
       "url": "https://www.mpfa.org.hk/sc/-/media/files/information-centre/research-and-statistics/other-reports/statistics/number_of_mpf_intermediaries01_sc.xlsx",
       "path": "data/current/number-of-mpf-intermediaries/sc/number_of_mpf_intermediaries01_sc.xlsx",
       "status": "ok",
-      "sha256": "e116b2070d7da2c6bc03a68e09e6d6f7e83b3197c59cef6f18eda7da7c0c689b",
-      "bytes": 12415
+      "sha256": "b844c63c04ef659cbb9be4b10e8f215b0903189c99e82d4e652afea194e63e0d",
+      "bytes": 12434
     },
     {
       "dataset": "number-of-mpf-intermediaries",
